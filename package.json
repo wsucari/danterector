@@ -1,0 +1,16 @@
+{
+  "name": "generador-banner-lista3-v5",
+  "version": "5.0.0",
+  "description": "Generador sencillo de banners de campaña Lista 3 con actualización automática y descarga PNG.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {}
+}
